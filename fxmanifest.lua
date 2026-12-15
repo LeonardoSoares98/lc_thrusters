@@ -7,6 +7,10 @@ ui_page "nui/ui.html"
 
 lua54 'yes'
 
+-- The Ramp's models (Config.Ramp). Delete these 2 lines together with the 'stream' folder to remove the ramp
+this_is_a_map 'yes'
+data_file 'DLC_ITYP_REQUEST' 'stream/lc_thrusters_ramp.ytyp'
+
 escrow_ignore {
 	'**'
 }
@@ -19,6 +23,7 @@ client_scripts {
 	"client/client_suction.lua",
 	"client/client_fx.lua",
 	"client/client_ui.lua",
+	"client/client_ramp.lua",
 }
 
 server_scripts {

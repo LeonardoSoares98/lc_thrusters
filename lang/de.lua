@@ -11,4 +11,8 @@ Lang['de'] = {
     ['thrusters_already_installed'] = "%s hat das Schubdüsenpaket bereits",
     ['thrusters_not_installed'] = "In %s ist kein Schubdüsenpaket eingebaut",
     ['thrusters_by_model'] = "Dieses Modell hat das Schubdüsenpaket immer (Config.Vehicles)",
+    ['ramp_moved'] = "Rampe nur für dich hierher verschoben. Kopiere die Zeilen aus F8 in Config.Ramp",
+    ['ramp_speed_usage'] = "Verwendung: /%s [km/h], oder /%s zum Ausschalten",
+    ['ramp_speed_off'] = "Geschwindigkeitsbegrenzung aus",
+    ['ramp_speed_on'] = "Geschwindigkeitsbegrenzung: %d km/h",
 }

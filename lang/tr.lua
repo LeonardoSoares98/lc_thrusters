@@ -11,4 +11,8 @@ Lang['tr'] = {
     ['thrusters_already_installed'] = "%s zaten itici paketine sahip",
     ['thrusters_not_installed'] = "%s aracında itici paketi takılı değil",
     ['thrusters_by_model'] = "Bu model her zaman itici paketiyle gelir (Config.Vehicles)",
+    ['ramp_moved'] = "Rampa yalnızca senin için buraya taşındı. F8'deki satırları Config.Ramp'e kopyala",
+    ['ramp_speed_usage'] = "Kullanım: /%s [km/h], kapatmak için /%s",
+    ['ramp_speed_off'] = "Hız sınırı kapalı",
+    ['ramp_speed_on'] = "Hız sınırı: %d km/h",
 }

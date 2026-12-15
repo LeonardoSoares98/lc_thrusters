@@ -62,3 +62,38 @@ Config.Effects = {
     groundSmoke = true,         -- Smoke on the ground under the car while it lifts near it
     volume = 0.5,               -- Thruster sound volume (0..1, 0 = no sound)
 }
+
+-- The Ramp: a 21 m course that curls up a wall and upside down, made for the fan and the thrusters. Every player places their own
+-- copy (with collision) while near it. To remove it for good, set enabled = false and delete the 'stream' folder and the
+-- 'this_is_a_map' and 'data_file' lines in fxmanifest.lua (client/client_ramp.lua, this block and 'source/ramp' can go too)
+Config.Ramp = {
+    enabled = true,
+    -- Where the curve starts (the base plate reaches 7 m in front of it) and the direction the cars drive toward the wall. The height
+    -- is found on the ground there, 'coords.z' is only used if the ground can't be found
+    coords = vector3(-1452.79, -2412.69, 13.95),
+    heading = 150.0,            -- Along the LSIA runway, from (-1383.6, -2292.81) toward (-1633.1, -2724.95)
+    sink = 0.0,                 -- m to lower the ramp into the ground (the base plate's edges already slope down to it)
+    markings = true,            -- The white X where the car lands and the red LED lines on the ground
+    spawnDistance = 450.0,      -- m, the ramp appears for the player inside this distance
+    despawnDistance = 550.0,    -- m, and is removed beyond this one
+    blip = {
+        enabled = true,
+        sprite = 38,
+        color = 1,
+        scale = 0.8,
+        name = "The Ramp",
+    },
+    -- Moves the ramp to where the player stands (start of the curve, facing the wall) and prints the lines for this block in F8.
+    -- It only moves the ramp for that player. Admins only (ACE permission "command.thrusters_ramp_here"), turn it off once the ramp is placed
+    placementCommand = {
+        enabled = true,
+        name = "thrusters_ramp_here",
+    },
+    -- Limits the speed of the vehicle the player drives, to hit the ramp at the same speed every run: /ramp_speed 90 (km/h), and
+    -- /ramp_speed alone to turn it off. It holds while a wheel touches a surface (the wall and the upside-down part included) and is
+    -- lifted in the air, so falls and thruster flight are never capped
+    speedLimitCommand = {
+        enabled = true,
+        name = "ramp_speed",
+    },
+}

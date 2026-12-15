@@ -11,4 +11,8 @@ Lang['en'] = {
     ['thrusters_already_installed'] = "%s already has the thruster package",
     ['thrusters_not_installed'] = "%s doesn't have the thruster package installed",
     ['thrusters_by_model'] = "This model always comes with the thruster package (Config.Vehicles)",
+    ['ramp_moved'] = "Ramp moved here for you only. Copy the lines from F8 into Config.Ramp",
+    ['ramp_speed_usage'] = "Usage: /%s [km/h], or /%s to turn it off",
+    ['ramp_speed_off'] = "Speed limit off",
+    ['ramp_speed_on'] = "Speed limit: %d km/h",
 }

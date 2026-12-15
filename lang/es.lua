@@ -11,4 +11,8 @@ Lang['es'] = {
     ['thrusters_already_installed'] = "%s ya tiene el paquete de propulsores",
     ['thrusters_not_installed'] = "%s no tiene el paquete de propulsores instalado",
     ['thrusters_by_model'] = "Este modelo siempre viene con el paquete de propulsores (Config.Vehicles)",
+    ['ramp_moved'] = "Rampa movida aquí solo para ti. Copia las líneas de F8 en Config.Ramp",
+    ['ramp_speed_usage'] = "Uso: /%s [km/h], o /%s para desactivarlo",
+    ['ramp_speed_off'] = "Límite de velocidad desactivado",
+    ['ramp_speed_on'] = "Límite de velocidad: %d km/h",
 }

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CMapTypes>
+  <archetypes>
+    <Item type="CBaseArchetypeDef">
+      <lodDist value="1000" />
+      <flags value="32" />
+      <specialAttribute value="0" />
+      <bbMin x="-13.021938" y="-8.612043" z="-0.41" />
+      <bbMax x="13.043928" y="12.76" z="23.555231" />
+      <bsCentre x="0.010994911" y="2.0739784" z="11.572616" />
+      <bsRadius value="20.679253" />
+      <hdTextureDist value="150" />
+      <name>lc_thrusters_ramp</name>
+      <textureDictionary>lc_thrusters_ramp</textureDictionary>
+      <physicsDictionary>lc_thrusters_ramp</physicsDictionary>
+      <assetType>ASSET_TYPE_DRAWABLE</assetType>
+      <assetName>lc_thrusters_ramp</assetName>
+    </Item>
+    <Item type="CBaseArchetypeDef">
+      <lodDist value="1000" />
+      <flags value="32" />
+      <specialAttribute value="0" />
+      <bbMin x="-22.06" y="-95.0" z="0.03" />
+      <bbMax x="11.806632" y="14.25" z="0.03" />
+      <bsCentre x="-5.1266837" y="-40.375" z="0.03" />
+      <bsRadius value="57.189404" />
+      <hdTextureDist value="150" />
+      <name>lc_thrusters_ramp_marks</name>
+      <textureDictionary>lc_thrusters_ramp_marks</textureDictionary>
+      <assetType>ASSET_TYPE_DRAWABLE</assetType>
+      <assetName>lc_thrusters_ramp_marks</assetName>
+    </Item>
+  </archetypes>
+  <name>lc_thrusters_ramp</name>
+</CMapTypes>
